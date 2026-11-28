@@ -1,0 +1,413 @@
+﻿Source,Relationship,Target,RelProps
+松材线虫病,INFLUENCED_BY,木质包装流通,{}
+松材线虫病,INFLUENCED_BY,光缆盘运输,{}
+松材线虫病,INFLUENCED_BY,纯林结构,{}
+松材线虫病,INFLUENCED_BY,高温干旱,{}
+松材线虫病,DISTRIBUTED_IN,加拿大,{}
+松材线虫病,DISTRIBUTED_IN,葡萄牙,{}
+松材线虫病,DISTRIBUTED_IN,墨西哥,{}
+松材线虫病,DISTRIBUTED_IN,中国,{}
+松材线虫病,DISTRIBUTED_IN,韩国,{}
+松材线虫病,DISTRIBUTED_IN,美国,{}
+松材线虫病,DISTRIBUTED_IN,日本,{}
+松材线虫病,DISTRIBUTED_IN,泰山,{}
+松材线虫病,DISTRIBUTED_IN,陕西省,{}
+松材线虫病,DISTRIBUTED_IN,江苏省,{}
+松材线虫病,DISTRIBUTED_IN,山东省,{}
+松材线虫病,DISTRIBUTED_IN,辽宁省,{}
+松材线虫病,DISTRIBUTED_IN,贵州省,{}
+松材线虫病,DISTRIBUTED_IN,广东省,{}
+松材线虫病,DISTRIBUTED_IN,安徽省,{}
+松材线虫病,DISTRIBUTED_IN,浙江省,{}
+松材线虫病,HAS_SYMPTOM,树脂分泌停止,{}
+松材线虫病,HAS_SYMPTOM,针叶红褐色,{}
+松材线虫病,HAS_SYMPTOM,含水率下降,{}
+松材线虫病,HAS_SYMPTOM,叶绿素下降,{}
+松材线虫病,HAS_SYMPTOM,媒介昆虫栖居痕迹,{}
+松材线虫病,HAS_SYMPTOM,针叶变黄褐,{}
+松材线虫病,HAS_SYMPTOM,枝条枯死,{}
+松材线虫病,HAS_SYMPTOM,蒸腾作用大幅下降,{}
+松材线虫病,HAS_SYMPTOM,短波红外反射率变化,{}
+松材线虫病,HAS_SYMPTOM,整株红褐色枯死,{}
+松材线虫病,HAS_SYMPTOM,树脂分泌减少/停止,{}
+松材线虫病,HAS_SYMPTOM,水分传导阻断,{}
+松材线虫病,HAS_SYMPTOM,针叶失水无光泽,{}
+松材线虫病,HAS_SYMPTOM,树脂道上皮细胞破坏,{}
+松材线虫病,HAS_SYMPTOM,红边位置蓝移,{}
+松材线虫病,HAS_SYMPTOM,绿光反射率升高,{}
+松材线虫病,HAS_SYMPTOM,叶绿素含量降低,{}
+松材线虫病,HAS_SYMPTOM,木质部蓝变,{}
+松材线虫病,CONTROLLED_BY,诱捕器,{}
+松材线虫病,CONTROLLED_BY,树干注药,{}
+松材线虫病,CONTROLLED_BY,检疫执法,{}
+松材线虫病,CONTROLLED_BY,疫木清理,{}
+松材线虫病,CONTROLLED_BY,飞机喷洒,{}
+松材线虫病,DEVELOPS_THROUGH,发病后期,{}
+松材线虫病,DEVELOPS_THROUGH,发病中期,{}
+松材线虫病,DEVELOPS_THROUGH,发病初期,{}
+松材线虫病,HAS_SYMPTOM_CATEGORY,病理组织症状,{}
+松材线虫病,HAS_SYMPTOM_CATEGORY,光谱遥感特征,{}
+松材线虫病,HAS_SYMPTOM_CATEGORY,内部生理症状,{}
+松材线虫病,HAS_SYMPTOM_CATEGORY,外部形态症状,{}
+松材线虫病,LEADS_TO_SUCCESSION,森林逆行演替,{condition: 缺乏治理/环境恶劣}
+松材线虫病,LEADS_TO_SUCCESSION,森林进展演替,{condition: 科学治理/补植改造}
+松材线虫,PRODUCES,纤维素酶,{}
+松材线虫,PRODUCES,毒素,{}
+松材线虫,ENTERS_HOST_VIA,产卵刻槽,{}
+松材线虫,ENTERS_HOST_VIA,取食伤口,{}
+松材线虫,BLOCKS,管胞,{}
+松材线虫,MIGRATES_TO,管胞,{}
+松材线虫,MULTIPLIES_IN,树脂道,{}
+松材线虫,SECRETES,纤维素酶,{}
+松材线虫,DEVELOPS_INTO,扩散型幼虫(L3),{}
+松材线虫,INDUCES_MECHANISM,气泡栓塞,{desc: 病原活动引发}
+松材线虫,INDUCES_MECHANISM,细胞器破坏,{desc: 病原活动引发}
+松材线虫,INDUCES_MECHANISM,管胞堵塞,{desc: 病原活动引发}
+松材线虫,INDUCES_MECHANISM,树脂道堵塞,{desc: 病原活动引发}
+松材线虫,INDUCES_MECHANISM,真菌次继感染,{desc: 病原活动引发}
+松材线虫,INDUCES_MECHANISM,水分运输阻断,{desc: 病原活动引发}
+松材线虫,TRANSMITS_VIA,补充营养传播,{}
+松材线虫,USES_MECHANISM,脱离机制,{}
+松材线虫,TRANSMITS_VIA,产卵传播,{}
+松材线虫,INFECTS,火炬松,{}
+松材线虫,INFECTS,赤松,{}
+松材线虫,INFECTS,黑松,{}
+松材线虫,INFECTS,湿地松,{}
+松材线虫,INFECTS,红松,{}
+松材线虫,INFECTS,马尾松,{}
+拟松材线虫,CONFUSED_WITH,松材线虫,{desc: 形态相似，需分子鉴定区分}
+中国,ISSUED_POLICY,突发林业有害生物事件处置办法,{}
+中国,ISSUED_POLICY,国家级森林病虫害工程治理,{}
+中国,ISSUED_POLICY,2025年无疫情目标,{}
+中国,ISSUED_POLICY,松材线虫病疫区管理办法,{}
+中国,HAS_OUTBREAK_RECORD,null,{}
+中国,HAS_OUTBREAK_RECORD,null,{}
+中国,HAS_OUTBREAK_RECORD,null,{}
+中国,HAS_OUTBREAK_RECORD,null,{}
+中国,HAS_OUTBREAK_RECORD,null,{}
+中国,LOCATED_IN,亚洲,{}
+日本,ISSUED_POLICY,松枯损对策特别措置法,{}
+日本,ISSUED_POLICY,森林病害防治三阶段战略,{}
+日本,LOCATED_IN,亚洲,{}
+韩国,LOCATED_IN,亚洲,{}
+葡萄牙,LOCATED_IN,欧洲,{}
+美国,ISSUED_POLICY,木削片进口禁令,{}
+美国,ISSUED_POLICY,木质包装强制检疫令,{}
+美国,LOCATED_IN,北美洲,{}
+加拿大,LOCATED_IN,北美洲,{}
+墨西哥,LOCATED_IN,北美洲,{}
+江苏省,LOCATED_IN,中国,{}
+浙江省,HAS_OUTBREAK_RECORD,null,{}
+浙江省,HAS_OUTBREAK_RECORD,null,{}
+浙江省,HAS_OUTBREAK_RECORD,null,{}
+浙江省,HAS_OUTBREAK_RECORD,null,{}
+浙江省,HAS_OUTBREAK_RECORD,null,{}
+浙江省,LOCATED_IN,中国,{}
+安徽省,LOCATED_IN,中国,{}
+山东省,HAS_OUTBREAK_RECORD,null,{}
+山东省,LOCATED_IN,中国,{}
+辽宁省,LOCATED_IN,中国,{}
+贵州省,HAS_OUTBREAK_RECORD,null,{}
+贵州省,HAS_OUTBREAK_RECORD,null,{}
+贵州省,HAS_OUTBREAK_RECORD,null,{}
+贵州省,LOCATED_IN,中国,{}
+陕西省,LOCATED_IN,中国,{}
+福建省,LOCATED_IN,中国,{}
+云南省,LOCATED_IN,中国,{}
+舟山市,HAS_OUTBREAK_RECORD,null,{}
+舟山市,HAS_OUTBREAK_RECORD,null,{}
+舟山市,HAS_OUTBREAK_RECORD,null,{}
+舟山市,LOCATED_IN,浙江省,{}
+宁波市,LOCATED_IN,浙江省,{}
+青岛市,HAS_OUTBREAK_RECORD,null,{}
+青岛市,LOCATED_IN,山东省,{}
+威海市,LOCATED_IN,山东省,{}
+泰山,LOCATED_IN,山东省,{}
+大连市,LOCATED_IN,辽宁省,{}
+抚顺市,LOCATED_IN,辽宁省,{}
+遵义市,HAS_OUTBREAK_RECORD,null,{}
+遵义市,LOCATED_IN,贵州省,{}
+马尾松,EMPLOYS_DEFENSE,树脂分泌防御,{}
+马尾松,HAS_RESISTANCE_LEVEL,高感,{}
+马尾松,HAS_RESISTANCE_LEVEL,高感/易感,{}
+马尾松,HAS_RESISTANCE_LEVEL,易感,{}
+马尾松,CONTAINS_SUBSTANCE,树脂,{}
+马尾松,CONTAINS_SUBSTANCE,萜烯类挥发物,{}
+马尾松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+马尾松,RESISTANCE_AFFECTED_BY,树龄因素,{details: 2-10龄幼树抗病，老龄易感}
+马尾松,HAS_RESISTANCE,高感/易感,{}
+马尾松,DISPLAYS_SYMPTOM,整株红褐色枯死,{}
+马尾松,DISPLAYS_SYMPTOM,针叶变黄褐,{}
+马尾松,DISPLAYS_SYMPTOM,针叶失水无光泽,{}
+马尾松,DISPLAYS_SYMPTOM,树脂分泌减少/停止,{}
+马尾松,DISPLAYS_SYMPTOM,水分传导阻断,{}
+马尾松,DISPLAYS_SYMPTOM,枝条枯死,{}
+黑松,HAS_RESISTANCE_LEVEL,高感,{}
+黑松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+黑松,HAS_RESISTANCE,高感,{}
+黑松,DISPLAYS_SYMPTOM,水分传导阻断,{}
+黑松,DISPLAYS_SYMPTOM,针叶失水无光泽,{}
+黑松,DISPLAYS_SYMPTOM,树脂分泌减少/停止,{}
+黑松,DISPLAYS_SYMPTOM,针叶变黄褐,{}
+黑松,DISPLAYS_SYMPTOM,整株红褐色枯死,{}
+黑松,DISPLAYS_SYMPTOM,枝条枯死,{}
+赤松,HAS_RESISTANCE_LEVEL,高感,{}
+赤松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+赤松,HAS_RESISTANCE,高感,{}
+赤松,DISPLAYS_SYMPTOM,整株红褐色枯死,{}
+赤松,DISPLAYS_SYMPTOM,树脂分泌减少/停止,{}
+赤松,DISPLAYS_SYMPTOM,水分传导阻断,{}
+赤松,DISPLAYS_SYMPTOM,针叶失水无光泽,{}
+赤松,DISPLAYS_SYMPTOM,枝条枯死,{}
+赤松,DISPLAYS_SYMPTOM,针叶变黄褐,{}
+红松,HAS_RESISTANCE_LEVEL,易感,{}
+红松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+红松,HAS_RESISTANCE,易感,{}
+红松,DISPLAYS_SYMPTOM,水分传导阻断,{}
+红松,DISPLAYS_SYMPTOM,针叶变黄褐,{}
+红松,DISPLAYS_SYMPTOM,针叶失水无光泽,{}
+红松,DISPLAYS_SYMPTOM,整株红褐色枯死,{}
+红松,DISPLAYS_SYMPTOM,树脂分泌减少/停止,{}
+红松,DISPLAYS_SYMPTOM,枝条枯死,{}
+火炬松,EMPLOYS_DEFENSE,树脂分泌防御,{}
+火炬松,HAS_RESISTANCE_LEVEL,抗性,{}
+火炬松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+火炬松,HAS_RESISTANCE,抗性,{}
+湿地松,EMPLOYS_DEFENSE,树脂分泌防御,{}
+湿地松,HAS_RESISTANCE_LEVEL,抗性,{}
+湿地松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+湿地松,HAS_RESISTANCE,抗性,{}
+松墨天牛,HAS_LIFE_STAGE,天牛成虫,{}
+松墨天牛,HAS_LIFE_STAGE,天牛幼虫,{}
+松墨天牛,HAS_LIFE_STAGE,天牛蛹,{}
+松墨天牛,HAS_LIFE_STAGE,天牛卵,{}
+松墨天牛,TRANSMITS_VIA_OVIPOSITION,松材线虫,{desc: 雌虫产卵刻槽造成伤口，线虫由此侵入}
+松墨天牛,TRANSMITS_VIA_FEEDING,松材线虫,{desc: 成虫取食嫩枝皮层，线虫从气门爬出侵入}
+松墨天牛,CO_HABITS_WITH,褐梗天牛,{desc: 常在同一疫木中发现，增加防治难度}
+松墨天牛,CAUSES_SYMPTOM,媒介昆虫栖居痕迹,{}
+松墨天牛,DISTRIBUTED_IN,泰山,{}
+松墨天牛,ENABLES,产卵传播,{}
+松墨天牛,ENABLES,补充营养传播,{}
+松墨天牛,CARRIES,拟松材线虫,{}
+松墨天牛,CARRIES,松材线虫,{}
+褐梗天牛,TRANSMITS_VIA_OVIPOSITION,松材线虫,{desc: 雌虫产卵刻槽造成伤口，线虫由此侵入}
+褐梗天牛,DISTRIBUTED_IN,辽宁省,{}
+褐梗天牛,DISTRIBUTED_IN,山东省,{}
+褐梗天牛,ENABLES,产卵传播,{}
+褐梗天牛,CARRIES,松材线虫,{}
+云杉花墨天牛,TRANSMITS_VIA_FEEDING,松材线虫,{desc: 成虫取食嫩枝皮层，线虫从气门爬出侵入}
+云杉花墨天牛,TRANSMITS_VIA_OVIPOSITION,松材线虫,{desc: 雌虫产卵刻槽造成伤口，线虫由此侵入}
+云杉花墨天牛,DISTRIBUTED_IN,辽宁省,{}
+云杉花墨天牛,CARRIES,松材线虫,{}
+小灰长角天牛,CARRIES,松材线虫,{}
+西藏墨天牛,DISTRIBUTED_IN,陕西省,{}
+西藏墨天牛,CARRIES,松材线虫,{}
+樟泥色天牛,CARRIES,松材线虫,{}
+粗鞘双条杉天牛,CARRIES,松材线虫,{}
+花绒寄甲,PARASITIZES,天牛幼虫,{efficiency: 高}
+花绒寄甲,PARASITIZES,天牛蛹,{}
+花绒寄甲,PREYS_ON,松墨天牛,{}
+管氏肿腿蜂,PARASITIZES,天牛幼虫,{efficiency: 中}
+管氏肿腿蜂,PREYS_ON,松墨天牛,{}
+松褐天牛肿腿蜂,PREYS_ON,松墨天牛,{}
+莱氏猛叩甲,PREYS_ON,松墨天牛,{}
+啄木鸟,PREYS_ON,松墨天牛,{}
+补充营养传播,OCCURS_AT,取食伤口,{}
+产卵传播,OCCURS_AT,产卵刻槽,{}
+含水率下降,DETECTED_BY,短波红外光谱监测,{}
+叶绿素下降,DETECTED_BY,红边位置蓝移监测,{}
+叶绿素下降,DETECTED_BY,绿光反射率监测,{}
+短波红外光谱监测,UTILIZES_FEATURE,红边位置蓝移,{}
+短波红外光谱监测,UTILIZES_FEATURE,绿光反射率升高,{}
+短波红外光谱监测,UTILIZES_FEATURE,短波红外反射率变化,{}
+红边位置蓝移监测,UTILIZES_FEATURE,绿光反射率升高,{}
+红边位置蓝移监测,UTILIZES_FEATURE,红边位置蓝移,{}
+红边位置蓝移监测,UTILIZES_FEATURE,短波红外反射率变化,{}
+绿光反射率监测,UTILIZES_FEATURE,绿光反射率升高,{}
+绿光反射率监测,UTILIZES_FEATURE,红边位置蓝移,{}
+绿光反射率监测,UTILIZES_FEATURE,短波红外反射率变化,{}
+高温干旱,PROMOTES_REPRODUCTION,松材线虫,{desc: 25℃以上繁殖极快，缩短生活史}
+疫木清理,USES_AGENT,磷化铝,{usage: 熏蒸处理}
+疫木清理,USES_AGENT,溴甲烷,{usage: 熏蒸处理}
+疫木清理,INCLUDES_TECHNIQUE,疫木热压处理,{}
+疫木清理,UTILIZES_TECH,钢丝网罩处理,{condition: 陡坡/深山难运出时}
+树干注药,USES_AGENT,阿维菌素,{}
+树干注药,USES_AGENT,甲维盐,{}
+树干注药,EVOLVED_INTO,根部灌注技术,{}
+飞机喷洒,USES_AGENT,噻虫啉,{}
+诱捕器,CONTROLS,松墨天牛,{}
+象山县,LOCATED_IN,宁波市,{}
+象山县,HAS_OUTBREAK_RECORD,null,{}
+普陀山,LOCATED_IN,舟山市,{}
+普陀山,HAS_OUTBREAK_RECORD,null,{}
+长岛县,LOCATED_IN,烟台市,{}
+长岛县,HAS_OUTBREAK_RECORD,null,{}
+荣成市,HAS_OUTBREAK_RECORD,null,{}
+荣成市,LOCATED_IN,威海市,{}
+崂山区,HAS_OUTBREAK_RECORD,null,{}
+崂山区,LOCATED_IN,青岛市,{}
+文登市,LOCATED_IN,威海市,{}
+文登市,HAS_OUTBREAK_RECORD,null,{}
+深圳市,LOCATED_IN,广东省,{}
+深圳市,HAS_OUTBREAK_RECORD,null,{}
+深圳市,HAS_OUTBREAK_RECORD,null,{}
+广东省,HAS_OUTBREAK_RECORD,null,{}
+广东省,LOCATED_IN,中国,{}
+烟台市,LOCATED_IN,山东省,{}
+树脂分泌减少/停止,BELONGS_TO,外部形态症状,{}
+树脂分泌减少/停止,APPEARS_IN,发病初期,{}
+树脂道堵塞,CAUSES,树脂分泌减少/停止,{}
+针叶失水无光泽,APPEARS_IN,发病初期,{}
+针叶失水无光泽,BELONGS_TO,外部形态症状,{}
+针叶变黄褐,APPEARS_IN,发病中期,{}
+针叶变黄褐,BELONGS_TO,外部形态症状,{}
+整株红褐色枯死,APPEARS_IN,发病后期,{}
+整株红褐色枯死,BELONGS_TO,外部形态症状,{}
+水分运输阻断,RESULTS_IN,整株红褐色枯死,{}
+水分运输阻断,CAUSES,短波红外反射率变化,{}
+水分运输阻断,CAUSES,整株红褐色枯死,{}
+枝条枯死,BELONGS_TO,外部形态症状,{}
+枝条枯死,APPEARS_IN,发病中期,{}
+媒介昆虫栖居痕迹,BELONGS_TO,外部形态症状,{}
+媒介昆虫栖居痕迹,APPEARS_IN,发病中期,{}
+蒸腾作用大幅下降,APPEARS_IN,发病初期,{}
+蒸腾作用大幅下降,BELONGS_TO,内部生理症状,{}
+管胞堵塞,CAUSES,蒸腾作用大幅下降,{}
+叶绿素含量降低,APPEARS_IN,发病中期,{}
+叶绿素含量降低,BELONGS_TO,内部生理症状,{}
+细胞器破坏,CAUSES,叶绿素含量降低,{}
+水分传导阻断,APPEARS_IN,发病中期,{}
+水分传导阻断,BELONGS_TO,内部生理症状,{}
+气泡栓塞,CAUSES,水分传导阻断,{}
+木质部蓝变,BELONGS_TO,病理组织症状,{}
+木质部蓝变,APPEARS_IN,发病后期,{}
+真菌次继感染,CAUSES,木质部蓝变,{}
+树脂道上皮细胞破坏,APPEARS_IN,发病初期,{}
+树脂道上皮细胞破坏,BELONGS_TO,病理组织症状,{}
+红边位置蓝移,APPEARS_IN,发病初期,{}
+红边位置蓝移,BELONGS_TO,光谱遥感特征,{}
+绿光反射率升高,BELONGS_TO,光谱遥感特征,{}
+绿光反射率升高,APPEARS_IN,发病中期,{}
+短波红外反射率变化,BELONGS_TO,光谱遥感特征,{}
+短波红外反射率变化,APPEARS_IN,发病初期,{}
+琉球松,HAS_RESISTANCE_LEVEL,高感,{}
+琉球松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+琉球松,HAS_RESISTANCE,高感,{}
+海岸松,HAS_RESISTANCE_LEVEL,高感,{}
+海岸松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+海岸松,HAS_RESISTANCE,高感,{}
+欧洲赤松,HAS_RESISTANCE_LEVEL,高感,{}
+欧洲赤松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+欧洲赤松,HAS_RESISTANCE,高感,{}
+油松,HAS_RESISTANCE_LEVEL,易感,{}
+油松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+油松,HAS_RESISTANCE,易感,{}
+华山松,HAS_RESISTANCE_LEVEL,易感,{}
+华山松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+华山松,HAS_RESISTANCE,易感,{}
+云南松,HAS_RESISTANCE_LEVEL,易感,{}
+云南松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+云南松,HAS_RESISTANCE,易感,{}
+白皮松,HAS_RESISTANCE_LEVEL,易感,{}
+白皮松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+白皮松,HAS_RESISTANCE,易感,{}
+黄山松,HAS_RESISTANCE_LEVEL,易感,{}
+黄山松,RELEASES,萜烯类挥发物,{condition: 感染或衰弱}
+黄山松,HAS_RESISTANCE,易感,{}
+国家级森林病虫害工程治理,RELATED_TO_DISEASE,松材线虫病,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,天敌昆虫增强,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,疫木热压处理,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,数字化监测平台,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,无人机智能识别,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,根部灌注技术,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,星-机-地协同遥感,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,钢丝网罩处理,{}
+国家级森林病虫害工程治理,PROMOTES_TECH,抗性树种选育,{}
+国家级森林病虫害工程治理,PROMOTES,星-机-地协同遥感,{}
+国家级森林病虫害工程治理,PROMOTES,抗性树种选育,{}
+突发林业有害生物事件处置办法,RELATED_TO_DISEASE,松材线虫病,{}
+松材线虫病疫区管理办法,RELATED_TO_DISEASE,松材线虫病,{}
+松材线虫病疫区管理办法,APPLIES_TO_REGION,舟山市,{}
+松材线虫病疫区管理办法,APPLIES_TO_REGION,浙江省,{}
+2025年无疫情目标,RELATED_TO_DISEASE,松材线虫病,{}
+松枯损对策特别措置法,RELATED_TO_DISEASE,松材线虫病,{}
+森林病害防治三阶段战略,RELATED_TO_DISEASE,松材线虫病,{}
+木质包装强制检疫令,RELATED_TO_DISEASE,松材线虫病,{}
+木质包装强制检疫令,TARGETS_PEST,松材线虫,{}
+木削片进口禁令,RELATED_TO_DISEASE,松材线虫病,{}
+星-机-地协同遥感,DETECTS_SYMPTOM,针叶变黄褐,{}
+星-机-地协同遥感,DETECTS_SYMPTOM,红边位置蓝移,{}
+星-机-地协同遥感,DETECTS_SYMPTOM,整株红褐色枯死,{}
+星-机-地协同遥感,MONITORS,松材线虫病,{}
+无人机智能识别,DETECTS_SYMPTOM,红边位置蓝移,{}
+无人机智能识别,DETECTS_SYMPTOM,针叶变黄褐,{}
+无人机智能识别,DETECTS_SYMPTOM,整株红褐色枯死,{}
+无人机智能识别,MONITORS,松材线虫病,{}
+数字化监测平台,MONITORS,松材线虫病,{}
+根部灌注技术,RELATED_TO_DISEASE,松材线虫病,{}
+根部灌注技术,INHIBITS_PATHOGEN,松材线虫,{}
+钢丝网罩处理,RELATED_TO_DISEASE,松材线虫病,{}
+钢丝网罩处理,BLOCKS_OR_KILLS,松墨天牛,{}
+疫木热压处理,RELATED_TO_DISEASE,松材线虫病,{}
+疫木热压处理,BLOCKS_OR_KILLS,松墨天牛,{}
+抗性树种选育,RELATED_TO_DISEASE,松材线虫病,{}
+抗性树种选育,DEVELOPS_VARIETY,湿地松,{}
+抗性树种选育,DEVELOPS_VARIETY,火炬松,{}
+天敌昆虫增强,RELATED_TO_DISEASE,松材线虫病,{}
+天敌昆虫增强,UTILIZES_ENEMY,啄木鸟,{}
+天敌昆虫增强,UTILIZES_ENEMY,莱氏猛叩甲,{}
+天敌昆虫增强,UTILIZES_ENEMY,管氏肿腿蜂,{}
+天敌昆虫增强,UTILIZES_ENEMY,花绒寄甲,{}
+天敌昆虫增强,UTILIZES_ENEMY,松褐天牛肿腿蜂,{}
+短角幽天牛,RELEVANT_TO_DISEASE,松材线虫病,{desc: 自动关联孤立节点}
+树脂道,PART_OF_PLANT,马尾松,{}
+树脂道,PART_OF,赤松,{}
+树脂道,PART_OF,欧洲赤松,{}
+树脂道,PART_OF,红松,{}
+树脂道,PART_OF,黄山松,{}
+树脂道,PART_OF,云南松,{}
+树脂道,PART_OF,华山松,{}
+树脂道,PART_OF,黑松,{}
+树脂道,PART_OF,海岸松,{}
+树脂道,PART_OF,白皮松,{}
+树脂道,PART_OF,琉球松,{}
+树脂道,PART_OF,油松,{}
+管胞,PART_OF_PLANT,马尾松,{}
+管胞,PART_OF,黑松,{}
+管胞,UNDERGOES,空穴化,{}
+管胞,PART_OF,黄山松,{}
+管胞,PART_OF,白皮松,{}
+管胞,PART_OF,云南松,{}
+管胞,PART_OF,华山松,{}
+管胞,PART_OF,油松,{}
+管胞,PART_OF,欧洲赤松,{}
+管胞,PART_OF,海岸松,{}
+管胞,PART_OF,琉球松,{}
+管胞,PART_OF,红松,{}
+管胞,PART_OF,赤松,{}
+气门,PART_OF_INSECT,松墨天牛,{}
+气门,BELONGS_TO,松墨天牛,{}
+蛹室,PART_OF_INSECT,松墨天牛,{}
+形成层,PART_OF_PLANT,马尾松,{}
+皮孔,PART_OF_PLANT,马尾松,{}
+纤维素酶,DEGRADES,树脂道,{target: 上皮细胞}
+萜烯类挥发物,ATTRACTS,松墨天牛,{purpose: 产卵}
+空穴化,LEADS_TO,栓塞,{}
+栓塞,CAUSES,水分运输阻断,{}
+氧化磷酸化,RELEVANT_TO_DISEASE,松材线虫病,{desc: 自动关联孤立节点}
+耐久型幼虫(L4),ENTERS_BODY_OF,天牛成虫,{via: 气门}
+耐久型幼虫(L4),STAGE_OF,松材线虫,{}
+耐久型幼虫(L4),EXITS_VIA,气门,{}
+耐久型幼虫(L4),ENTERS_VECTOR,松墨天牛,{via: 气门/体壁}
+扩散型幼虫(L3),AGGREGATES_AROUND,天牛蛹,{trigger: 天牛化蛹信号(CO2/萜烯)}
+扩散型幼虫(L3),STAGE_OF,松材线虫,{}
+扩散型幼虫(L3),MOLTS_INTO,耐久型幼虫(L4),{trigger: 天牛羽化信号}
+扩散型幼虫(L3),GATHERS_AT,蛹室,{}
+取食伤口,PART_OF_PLANT,马尾松,{}
+产卵刻槽,PART_OF_PLANT,马尾松,{}
+杀螟松,RELEVANT_TO_DISEASE,松材线虫病,{desc: 自动关联孤立节点}
+天牛卵,DEVELOPS_INTO,天牛幼虫,{}
+天牛幼虫,DEVELOPS_INTO,天牛蛹,{}
+天牛蛹,DEVELOPS_INTO,天牛成虫,{}
+天牛成虫,LAYS_EGG,天牛卵,{}
+过敏性坏死反应,RELEVANT_TO_DISEASE,松材线虫病,{desc: 自动关联孤立节点}

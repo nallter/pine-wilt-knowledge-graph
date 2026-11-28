@@ -1,0 +1,27 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+# Generated files and private runtime data
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+instance/
+uploads/
+logs/
+*.log
+build/
+dist/
+.idea/
+.vscode/
+.pytest_cache/
+coverage/
+.DS_Store
